@@ -38,7 +38,7 @@ Personen im Messlauf sind simuliert: Ein Skript klickt im Browser und schickt di
 | Forschung, die stimmt | jede Ausstellung fasst eine begutachtete, frei lizenzierte Übersichtsarbeit zusammen: Titel, Autorinnen und Autoren, Datum, Kurzbeschreibung, Schlagwörter, DOI, Lizenz | 101 Belege mit 153 wörtlichen Zitaten aus den Quellen ([BELEGE.md](inhalte/BELEGE.md)) |
 | Bilder, Ton, Video, PDF | jedes Medium mit Urheber und Lizenz; Bilder in drei Größen mit festen Maßen; Video mit Untertiteln; Audio und Video auch als Text beschrieben; Herunterladen je Datei abschaltbar | Layout springt beim Laden kaum: höchstens 0,05 auf Startseite und Ausstellung (gut ist unter 0,1) |
 | Grafiken zum Anklicken | Bild mit nummerierten Punkten (Magen eines Wiederkäuers) und Balkendiagramm aus einer Tabelle (Atmung bei Hitze); beide in der Redaktion pflegbar, beide auch als Text | – |
-| Rätsel mit Erklärung | fünf Formen: Quiz, Mehrfachauswahl, Richtig/Falsch, Bilderrätsel, Zuordnung; Rückmeldung sofort, in Zeichen und Worten, mit Erklärung aus der Studie | alle fünf je richtig und falsch beantwortet, Rückmeldung jedes Mal wie erwartet |
+| Rätsel mit Erklärung | fünf Formen: Quiz, Mehrfachauswahl, Richtig/Falsch, Bilderrätsel, Zuordnung; Rückmeldung sofort, in Zeichen und Worten, mit Erklärung aus der Quelle | alle fünf je richtig und falsch beantwortet, Rückmeldung jedes Mal wie erwartet |
 | Spielerisch, nie Pflicht | Entdeckerpass mit Stempeln; jeder Inhalt ist auch ohne Rätsel erreichbar; der Fortschritt bleibt im Browser | – |
 | Redaktion ohne Programmierung | Formulare für jede Art von Inhalt, Deutsch und Englisch nebeneinander; „Prüfen“ nennt Fehler in Worten; Vorschau vor dem Veröffentlichen; jede Speicherung eine Version, alte Versionen zurückholbar | im Browser durchgespielt: Autorin speichert, darf nicht veröffentlichen; Redaktion prüft in der Vorschau, veröffentlicht, holt den alten Stand zurück |
 | Rollen und Protokoll | Autorin/Autor (Entwürfe), Redaktion (veröffentlichen), Administration (Konten, Einstellungen); Protokoll aller sicherheitsrelevanten Ereignisse | 7 Protokolleinträge im durchgespielten Ablauf |
@@ -84,8 +84,10 @@ Kurz: Inhalte, Redaktion und Messung liegen offen.
   Grafiken und Seiten sind Formulare ([Redaktionshandbuch](docs/REDAKTION.md)).
 - **Die Messung ist wiederholbar.** Ein Befehl startet App, Browser und Messlauf und schreibt das Protokoll neu.
 
+## Text des Rundgangs
+
 <details>
-<summary><b>Text des Rundgangs</b> (die Sätze im Video)</summary>
+<summary>Die Sätze im Video (aufklappen)</summary>
 
 Sechs Szenen. Oben rechts steht die ganze Zeit: github.com/panoherbe/hofwissen.
 
@@ -151,4 +153,7 @@ vertraglich vereinbarten Rechte.
 Inhalte: Die Texte der Ausstellungen fassen Studien unter CC BY 4.0 zusammen; die Texte der Grafik zum Magen stützen
 sich auf Wikipedia (CC BY-SA 4.0). Bilder, Ton und Video aus Wikimedia Commons und das PDF der Studie tragen ihre
 eigene Lizenz (gemeinfrei, CC0, CC BY 4.0, CC BY-SA 2.0, 3.0 oder 4.0), genannt an jedem Medium und in
-[QUELLEN.md](inhalte/QUELLEN.md). Schriften: SIL Open Font License 1.1.
+[QUELLEN.md](inhalte/QUELLEN.md). Rundgang und Bilder in `medien/` zeigen diese Fotos mit ihrer eigenen Lizenz.
+Schriften: SIL Open Font License 1.1.
+
+© 2026 Panagiotis Herbe
