@@ -1,0 +1,871 @@
+{
+  "zeitpunkt": "2026-11-16T12:35:00.416Z",
+  "app": "http://hofwissen:8080",
+  "hinweis": "Alle Personen in diesem Lauf sind simuliert (vom Skript gesteuert).",
+  "umgebung": {
+    "axe": "axe-core 4.10.2 (https://cdn.jsdelivr.net/npm/axe-core@4.10.2/axe.min.js)",
+    "axeRegeln": "wcag2a, wcag2aa, wcag21a, wcag21aa",
+    "browser": "Chrome/158.0.8127.18",
+    "node": "v24.22.2"
+  },
+  "tests": {
+    "bestanden": 54,
+    "gesamt": 54,
+    "fehlgeschlagen": 0,
+    "dauerMs": 1058
+  },
+  "barrierefreiheit": {
+    "ansichten": {
+      "rechner-de-start": {
+        "verstoesse": [],
+        "bestanden": 28,
+        "unvollstaendig": []
+      },
+      "rechner-de-kategorie-rind": {
+        "verstoesse": [],
+        "bestanden": 22,
+        "unvollstaendig": []
+      },
+      "rechner-de-kategorie-schwein": {
+        "verstoesse": [],
+        "bestanden": 22,
+        "unvollstaendig": []
+      },
+      "rechner-de-kategorie-gefluegel": {
+        "verstoesse": [],
+        "bestanden": 22,
+        "unvollstaendig": []
+      },
+      "rechner-de-schwerpunkt-hitzestress": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "rechner-de-schwerpunkt-pansen-methan": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "rechner-de-schwerpunkt-schwanzbeissen": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "rechner-de-schwerpunkt-federpicken": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "rechner-de-schwerpunkt-huehner-kognition": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "rechner-de-ausstellung-hitzestress-milchkuehe": {
+        "verstoesse": [],
+        "bestanden": 31,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rechner-de-ausstellung-pansen-mikroben-methan": {
+        "verstoesse": [],
+        "bestanden": 32,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rechner-de-ausstellung-schwanzbeissen-beschaeftigung": {
+        "verstoesse": [],
+        "bestanden": 27,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rechner-de-ausstellung-federpicken-einstreu": {
+        "verstoesse": [],
+        "bestanden": 27,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rechner-de-ausstellung-kluge-huehner": {
+        "verstoesse": [],
+        "bestanden": 33,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rechner-de-suche": {
+        "verstoesse": [],
+        "bestanden": 30,
+        "unvollstaendig": []
+      },
+      "rechner-de-suche-hitze": {
+        "verstoesse": [],
+        "bestanden": 30,
+        "unvollstaendig": []
+      },
+      "rechner-de-suche-filter": {
+        "verstoesse": [],
+        "bestanden": 30,
+        "unvollstaendig": []
+      },
+      "rechner-de-pass": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rechner-de-seite-ueber": {
+        "verstoesse": [],
+        "bestanden": 17,
+        "unvollstaendig": []
+      },
+      "rechner-de-seite-barrierefreiheit": {
+        "verstoesse": [],
+        "bestanden": 17,
+        "unvollstaendig": []
+      },
+      "rechner-de-seite-datenschutz": {
+        "verstoesse": [],
+        "bestanden": 17,
+        "unvollstaendig": []
+      },
+      "rechner-en-start": {
+        "verstoesse": [],
+        "bestanden": 28,
+        "unvollstaendig": []
+      },
+      "rechner-en-kategorie-rind": {
+        "verstoesse": [],
+        "bestanden": 22,
+        "unvollstaendig": []
+      },
+      "rechner-en-kategorie-schwein": {
+        "verstoesse": [],
+        "bestanden": 22,
+        "unvollstaendig": []
+      },
+      "rechner-en-kategorie-gefluegel": {
+        "verstoesse": [],
+        "bestanden": 22,
+        "unvollstaendig": []
+      },
+      "rechner-en-schwerpunkt-hitzestress": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "rechner-en-schwerpunkt-pansen-methan": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "rechner-en-schwerpunkt-schwanzbeissen": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "rechner-en-schwerpunkt-federpicken": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "rechner-en-schwerpunkt-huehner-kognition": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "rechner-en-ausstellung-hitzestress-milchkuehe": {
+        "verstoesse": [],
+        "bestanden": 31,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rechner-en-ausstellung-pansen-mikroben-methan": {
+        "verstoesse": [],
+        "bestanden": 32,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rechner-en-ausstellung-schwanzbeissen-beschaeftigung": {
+        "verstoesse": [],
+        "bestanden": 27,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rechner-en-ausstellung-federpicken-einstreu": {
+        "verstoesse": [],
+        "bestanden": 27,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rechner-en-ausstellung-kluge-huehner": {
+        "verstoesse": [],
+        "bestanden": 33,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rechner-en-suche": {
+        "verstoesse": [],
+        "bestanden": 30,
+        "unvollstaendig": []
+      },
+      "rechner-en-suche-hitze": {
+        "verstoesse": [],
+        "bestanden": 28,
+        "unvollstaendig": []
+      },
+      "rechner-en-suche-filter": {
+        "verstoesse": [],
+        "bestanden": 30,
+        "unvollstaendig": []
+      },
+      "rechner-en-pass": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rechner-en-seite-ueber": {
+        "verstoesse": [],
+        "bestanden": 17,
+        "unvollstaendig": []
+      },
+      "rechner-en-seite-barrierefreiheit": {
+        "verstoesse": [],
+        "bestanden": 17,
+        "unvollstaendig": []
+      },
+      "rechner-en-seite-datenschutz": {
+        "verstoesse": [],
+        "bestanden": 17,
+        "unvollstaendig": []
+      },
+      "telefon-de-start": {
+        "verstoesse": [],
+        "bestanden": 28,
+        "unvollstaendig": []
+      },
+      "telefon-de-kategorie-rind": {
+        "verstoesse": [],
+        "bestanden": 22,
+        "unvollstaendig": []
+      },
+      "telefon-de-kategorie-schwein": {
+        "verstoesse": [],
+        "bestanden": 22,
+        "unvollstaendig": []
+      },
+      "telefon-de-kategorie-gefluegel": {
+        "verstoesse": [],
+        "bestanden": 22,
+        "unvollstaendig": []
+      },
+      "telefon-de-schwerpunkt-hitzestress": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "telefon-de-schwerpunkt-pansen-methan": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "telefon-de-schwerpunkt-schwanzbeissen": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "telefon-de-schwerpunkt-federpicken": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "telefon-de-schwerpunkt-huehner-kognition": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "telefon-de-ausstellung-hitzestress-milchkuehe": {
+        "verstoesse": [],
+        "bestanden": 31,
+        "unvollstaendig": []
+      },
+      "telefon-de-ausstellung-pansen-mikroben-methan": {
+        "verstoesse": [],
+        "bestanden": 32,
+        "unvollstaendig": []
+      },
+      "telefon-de-ausstellung-schwanzbeissen-beschaeftigung": {
+        "verstoesse": [],
+        "bestanden": 27,
+        "unvollstaendig": []
+      },
+      "telefon-de-ausstellung-federpicken-einstreu": {
+        "verstoesse": [],
+        "bestanden": 27,
+        "unvollstaendig": []
+      },
+      "telefon-de-ausstellung-kluge-huehner": {
+        "verstoesse": [],
+        "bestanden": 33,
+        "unvollstaendig": []
+      },
+      "telefon-de-suche": {
+        "verstoesse": [],
+        "bestanden": 29,
+        "unvollstaendig": []
+      },
+      "telefon-de-suche-hitze": {
+        "verstoesse": [],
+        "bestanden": 29,
+        "unvollstaendig": []
+      },
+      "telefon-de-suche-filter": {
+        "verstoesse": [],
+        "bestanden": 30,
+        "unvollstaendig": []
+      },
+      "telefon-de-pass": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "telefon-de-seite-ueber": {
+        "verstoesse": [],
+        "bestanden": 17,
+        "unvollstaendig": []
+      },
+      "telefon-de-seite-barrierefreiheit": {
+        "verstoesse": [],
+        "bestanden": 17,
+        "unvollstaendig": []
+      },
+      "telefon-de-seite-datenschutz": {
+        "verstoesse": [],
+        "bestanden": 17,
+        "unvollstaendig": []
+      },
+      "telefon-en-start": {
+        "verstoesse": [],
+        "bestanden": 28,
+        "unvollstaendig": []
+      },
+      "telefon-en-kategorie-rind": {
+        "verstoesse": [],
+        "bestanden": 22,
+        "unvollstaendig": []
+      },
+      "telefon-en-kategorie-schwein": {
+        "verstoesse": [],
+        "bestanden": 22,
+        "unvollstaendig": []
+      },
+      "telefon-en-kategorie-gefluegel": {
+        "verstoesse": [],
+        "bestanden": 22,
+        "unvollstaendig": []
+      },
+      "telefon-en-schwerpunkt-hitzestress": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "telefon-en-schwerpunkt-pansen-methan": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "telefon-en-schwerpunkt-schwanzbeissen": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "telefon-en-schwerpunkt-federpicken": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "telefon-en-schwerpunkt-huehner-kognition": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "telefon-en-ausstellung-hitzestress-milchkuehe": {
+        "verstoesse": [],
+        "bestanden": 31,
+        "unvollstaendig": []
+      },
+      "telefon-en-ausstellung-pansen-mikroben-methan": {
+        "verstoesse": [],
+        "bestanden": 32,
+        "unvollstaendig": []
+      },
+      "telefon-en-ausstellung-schwanzbeissen-beschaeftigung": {
+        "verstoesse": [],
+        "bestanden": 27,
+        "unvollstaendig": []
+      },
+      "telefon-en-ausstellung-federpicken-einstreu": {
+        "verstoesse": [],
+        "bestanden": 27,
+        "unvollstaendig": []
+      },
+      "telefon-en-ausstellung-kluge-huehner": {
+        "verstoesse": [],
+        "bestanden": 33,
+        "unvollstaendig": []
+      },
+      "telefon-en-suche": {
+        "verstoesse": [],
+        "bestanden": 29,
+        "unvollstaendig": []
+      },
+      "telefon-en-suche-hitze": {
+        "verstoesse": [],
+        "bestanden": 27,
+        "unvollstaendig": []
+      },
+      "telefon-en-suche-filter": {
+        "verstoesse": [],
+        "bestanden": 30,
+        "unvollstaendig": []
+      },
+      "telefon-en-pass": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "telefon-en-seite-ueber": {
+        "verstoesse": [],
+        "bestanden": 17,
+        "unvollstaendig": []
+      },
+      "telefon-en-seite-barrierefreiheit": {
+        "verstoesse": [],
+        "bestanden": 17,
+        "unvollstaendig": []
+      },
+      "telefon-en-seite-datenschutz": {
+        "verstoesse": [],
+        "bestanden": 17,
+        "unvollstaendig": []
+      },
+      "rueckmeldung-quiz-richtig": {
+        "verstoesse": [],
+        "bestanden": 31,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rueckmeldung-quiz-falsch": {
+        "verstoesse": [],
+        "bestanden": 31,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rueckmeldung-richtigfalsch-richtig": {
+        "verstoesse": [],
+        "bestanden": 31,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rueckmeldung-richtigfalsch-falsch": {
+        "verstoesse": [],
+        "bestanden": 31,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rueckmeldung-bilderraetsel-richtig": {
+        "verstoesse": [],
+        "bestanden": 32,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rueckmeldung-bilderraetsel-falsch": {
+        "verstoesse": [],
+        "bestanden": 32,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rueckmeldung-zuordnung-richtig": {
+        "verstoesse": [],
+        "bestanden": 32,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rueckmeldung-zuordnung-falsch": {
+        "verstoesse": [],
+        "bestanden": 32,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rueckmeldung-mehrfach-richtig": {
+        "verstoesse": [],
+        "bestanden": 30,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "rueckmeldung-mehrfach-falsch": {
+        "verstoesse": [],
+        "bestanden": 27,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "infografik-balken": {
+        "verstoesse": [],
+        "bestanden": 31,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "infografik-hotspot": {
+        "verstoesse": [],
+        "bestanden": 32,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "redaktion-anmeldung": {
+        "verstoesse": [],
+        "bestanden": 19,
+        "unvollstaendig": []
+      },
+      "redaktion-uebersicht": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "redaktion-liste": {
+        "verstoesse": [],
+        "bestanden": 19,
+        "unvollstaendig": []
+      },
+      "redaktion-editor": {
+        "verstoesse": [],
+        "bestanden": 23,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "redaktion-editor-fehler": {
+        "verstoesse": [],
+        "bestanden": 27,
+        "unvollstaendig": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      },
+      "vorschau-ausstellung": {
+        "verstoesse": [],
+        "bestanden": 31,
+        "unvollstaendig": [
+          "color-contrast"
+        ]
+      },
+      "redaktion-statistik": {
+        "verstoesse": [],
+        "bestanden": 25,
+        "unvollstaendig": []
+      },
+      "redaktion-konten": {
+        "verstoesse": [],
+        "bestanden": 24,
+        "unvollstaendig": []
+      },
+      "redaktion-einstellungen": {
+        "verstoesse": [],
+        "bestanden": 20,
+        "unvollstaendig": []
+      },
+      "redaktion-protokoll": {
+        "verstoesse": [],
+        "bestanden": 19,
+        "unvollstaendig": []
+      },
+      "redaktion-medien": {
+        "verstoesse": [],
+        "bestanden": 21,
+        "unvollstaendig": []
+      }
+    },
+    "zusammenfassung": {
+      "ansichten": 107,
+      "ohneVerstoss": 107,
+      "verstoesse": 0,
+      "hinweis": "Automatische Prüfung; ersetzt keine Prüfung mit Bildschirmlesern und keinen BITV-Test."
+    }
+  },
+  "tastatur": {
+    "ausstellung": "hitzestress-milchkuehe",
+    "quiz": "quiz-hitzestress",
+    "fragen": 4,
+    "tabBisZumQuiz": 27,
+    "tastendrueckeGesamt": 50,
+    "ergebnis": "✓ Richtig! 4 von 4 richtig",
+    "rueckmeldungAngesagt": true
+  },
+  "fokus": {
+    "tabSchritte": 38,
+    "sichtbarerFokus": 38
+  },
+  "sprachwechsel": {
+    "ausstellung": {
+      "vorher": "/de/ausstellung/hitzestress-milchkuehe",
+      "nachher": "/en/ausstellung/hitzestress-milchkuehe",
+      "scrollVorher": 2773,
+      "scrollNachher": 2773,
+      "fokusAufUmschalter": true,
+      "ueberschrift": "Try it yourself"
+    },
+    "suche": {
+      "adresse": "/en/suche?q=Hitze&sortierung=aktualitaet",
+      "suchfeld": "Hitze",
+      "sortierung": "aktualitaet"
+    }
+  },
+  "layout": {
+    "rechner-start": 0.05,
+    "rechner-ausstellung": 0.05,
+    "telefon-start": 0,
+    "telefon-ausstellung": 0
+  },
+  "laden": {
+    "rechner-start": {
+      "cls": 0.05,
+      "domFertigMs": 25,
+      "geladenMs": 26,
+      "uebertragenKB": 363,
+      "anfragen": 21
+    },
+    "rechner-ausstellung": {
+      "cls": 0.05,
+      "domFertigMs": 19,
+      "geladenMs": 19,
+      "uebertragenKB": 542,
+      "anfragen": 18
+    },
+    "telefon-start": {
+      "cls": 0,
+      "domFertigMs": 16,
+      "geladenMs": 16,
+      "uebertragenKB": 296,
+      "anfragen": 19
+    },
+    "telefon-ausstellung": {
+      "cls": 0,
+      "domFertigMs": 18,
+      "geladenMs": 19,
+      "uebertragenKB": 171,
+      "anfragen": 17
+    },
+    "hinweis": "Lokal im Container gemessen, ohne Netz-Drosselung; zeigt Datenmengen und Layout, nicht die Ladezeit im Internet."
+  },
+  "interaktionen": {
+    "je": {
+      "quiz": [
+        {
+          "element": "quiz-hitzestress",
+          "antwort": "richtig gewählt",
+          "erwartet": "richtig",
+          "angezeigt": "richtig"
+        },
+        {
+          "element": "quiz-hitzestress",
+          "antwort": "falsch gewählt",
+          "erwartet": "falsch",
+          "angezeigt": "falsch"
+        },
+        {
+          "element": "quiz-schwanzbeissen",
+          "antwort": "richtig gewählt",
+          "erwartet": "richtig",
+          "angezeigt": "richtig"
+        },
+        {
+          "element": "quiz-schwanzbeissen",
+          "antwort": "falsch gewählt",
+          "erwartet": "falsch",
+          "angezeigt": "falsch"
+        },
+        {
+          "element": "quiz-huehner",
+          "antwort": "richtig gewählt",
+          "erwartet": "richtig",
+          "angezeigt": "richtig"
+        },
+        {
+          "element": "quiz-huehner",
+          "antwort": "falsch gewählt",
+          "erwartet": "falsch",
+          "angezeigt": "falsch"
+        }
+      ],
+      "richtigfalsch": [
+        {
+          "element": "richtigfalsch-hitzestress",
+          "antwort": "richtig gewählt",
+          "erwartet": "richtig",
+          "angezeigt": "richtig"
+        },
+        {
+          "element": "richtigfalsch-hitzestress",
+          "antwort": "falsch gewählt",
+          "erwartet": "falsch",
+          "angezeigt": "falsch"
+        },
+        {
+          "element": "richtigfalsch-federpicken",
+          "antwort": "richtig gewählt",
+          "erwartet": "richtig",
+          "angezeigt": "richtig"
+        },
+        {
+          "element": "richtigfalsch-federpicken",
+          "antwort": "falsch gewählt",
+          "erwartet": "falsch",
+          "angezeigt": "falsch"
+        }
+      ],
+      "bilderraetsel": [
+        {
+          "element": "bilderraetsel-wiederkaeuen",
+          "antwort": "richtig gewählt",
+          "erwartet": "richtig",
+          "angezeigt": "richtig"
+        },
+        {
+          "element": "bilderraetsel-wiederkaeuen",
+          "antwort": "falsch gewählt",
+          "erwartet": "falsch",
+          "angezeigt": "falsch"
+        },
+        {
+          "element": "bilderraetsel-gefieder",
+          "antwort": "richtig gewählt",
+          "erwartet": "richtig",
+          "angezeigt": "richtig"
+        },
+        {
+          "element": "bilderraetsel-gefieder",
+          "antwort": "falsch gewählt",
+          "erwartet": "falsch",
+          "angezeigt": "falsch"
+        }
+      ],
+      "zuordnung": [
+        {
+          "element": "zuordnung-pansenmikroben",
+          "antwort": "richtig gewählt",
+          "erwartet": "richtig",
+          "angezeigt": "richtig"
+        },
+        {
+          "element": "zuordnung-pansenmikroben",
+          "antwort": "falsch gewählt",
+          "erwartet": "falsch",
+          "angezeigt": "falsch"
+        },
+        {
+          "element": "zuordnung-huehner",
+          "antwort": "richtig gewählt",
+          "erwartet": "richtig",
+          "angezeigt": "richtig"
+        },
+        {
+          "element": "zuordnung-huehner",
+          "antwort": "falsch gewählt",
+          "erwartet": "falsch",
+          "angezeigt": "falsch"
+        }
+      ],
+      "mehrfach": [
+        {
+          "element": "mehrfach-beschaeftigung",
+          "antwort": "richtig gewählt",
+          "erwartet": "richtig",
+          "angezeigt": "richtig"
+        },
+        {
+          "element": "mehrfach-beschaeftigung",
+          "antwort": "falsch gewählt",
+          "erwartet": "teilweise",
+          "angezeigt": "teilweise"
+        }
+      ]
+    },
+    "typen": [
+      "bilderraetsel",
+      "mehrfach",
+      "quiz",
+      "richtigfalsch",
+      "zuordnung"
+    ],
+    "stimmig": true
+  },
+  "infografik": {
+    "balken-atemfrequenz": {
+      "typ": "balken",
+      "ausstellung": "hitzestress-milchkuehe",
+      "punkte": 4,
+      "textNachKlick": "Sommer, THI 83,3 (Tunesien)\n\n79,4 Atemzüge pro Minute\n\nDieselbe Studie im Sommer"
+    },
+    "hotspot-wiederkaeuermagen": {
+      "typ": "hotspot",
+      "ausstellung": "pansen-mikroben-methan",
+      "punkte": 5,
+      "textNachKlick": "Punkt 2\n\nPansen\n\nDer erste Vormagen und der wichtigste Ort, an dem Mikroben das "
+    }
+  },
+  "redaktion": {
+    "vorschauImEditor": true,
+    "autorSiehtVeroeffentlichen": false,
+    "gespeichertAlsEntwurf": true,
+    "oeffentlichNochAlt": true,
+    "fehlermeldung": "Titel (Deutsch) fehlt",
+    "feldMarkiert": true,
+    "vorschauZeigtEntwurf": true,
+    "nachVeroeffentlichenOeffentlich": true,
+    "versionen": 4,
+    "wiederhergestellt": true,
+    "protokollEintraege": 7
+  },
+  "last": {
+    "simuliert": true,
+    "beschreibung": "50 gleichzeitige simulierte Abrufe ohne Pause, 20 s, gemischt: Struktur, alle Ausstellungen, Suchen, Startseite",
+    "anfragen": 38245,
+    "jeSekunde": 1912,
+    "fehler": 0,
+    "medianMs": 24.9,
+    "p95Ms": 31.4,
+    "p99Ms": 51.6
+  },
+  "fehler": [],
+  "umfang": {
+    "kategorien": 3,
+    "schwerpunkte": 5,
+    "ausstellungen": 5
+  }
+}

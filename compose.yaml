@@ -1,0 +1,27 @@
+# Start:   docker compose up -d --build   →  http://localhost:8080/de/   (Redaktion: /redaktion)
+# Tests:   docker compose run --rm test
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:${HW_PORT:-8080}:8080"
+    environment:
+      HW_DEMO: "${HW_DEMO:-1}"                                    # Vorführkonten admin, redaktion, autor
+      HW_DEMO_PASSWORT: "${HW_DEMO_PASSWORT:-vorfuehrung-2026}"   # für echten Einsatz ändern oder HW_DEMO=0
+      HW_SICHERE_COOKIES: "${HW_SICHERE_COOKIES:-0}"              # hinter HTTPS: 1
+    volumes:
+      - daten:/daten
+    restart: unless-stopped
+
+  test:
+    image: node:24-alpine
+    profiles: ["test"]
+    working_dir: /app
+    environment:
+      NODE_NO_WARNINGS: "1"
+    volumes:
+      - .:/app:ro
+    command: ["node", "--test", "--test-reporter=spec", "test/*.test.js"]
+
+volumes:
+  daten:
