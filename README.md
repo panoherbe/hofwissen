@@ -29,7 +29,7 @@ Schweinen und Hühnern; Themen, Texte und Rätsel stehen in der Redaktion, nicht
 > **Demo-Version.** Dieses Repository zeigt Bilder, Messwerte und Prüfprotokolle des Prototyps. Der Quellcode ist nicht Teil der Demo-Version. Fassungen bis einschließlich Commit `bcda69e` stehen unter AGPL-3.0-only und bleiben unter dieser Lizenz; ab dem Commit „Demo-Version“ (14.12.2026) gilt: alle Rechte vorbehalten.
 > **Vorführung und Einsicht im Termin für Verwaltungen, Vergabestellen und Partner auf Anfrage:** [kontakt@panoherbe.com](mailto:kontakt@panoherbe.com).
 
-## Was die Plattform kann, läuft hier schon
+## Was die Plattform kann, läuft im Prototyp
 
 Kurz: Jede Zeile ist umgesetzt und läuft. Jede Zahl stammt aus dem Messlauf vom 16.11.2026
 ([Messprotokoll](nachweis/PROTOKOLL.md), Rohdaten [`nachweis/messwerte.json`](nachweis/messwerte.json)). Alle
@@ -59,7 +59,7 @@ Kurz: Inhalte, Redaktion und Messung sind belegt.
   zitiert sie wörtlich mit Fundstelle, [QUELLEN.md](inhalte/QUELLEN.md) nennt Lizenz und Prüfweg jeder Datei.
 - **Die Redaktion braucht keinen Code.** Kategorien, Schwerpunkte, Ausstellungen, Publikationen, Medien, Rätsel,
   Grafiken und Seiten sind Formulare.
-- **Die Messung ist wiederholbar.** Ein Messlauf startet App und Browser und schreibt das [Protokoll](nachweis/PROTOKOLL.md) neu.
+- **Die Messung ist wiederholbar.** Der Messlauf startet App und Browser und schreibt das [Protokoll](nachweis/PROTOKOLL.md) neu; im Termin führe ich ihn vor.
 
 ## Text des Rundgangs
 
@@ -87,7 +87,7 @@ Kurz: Ein laufender, geprüfter Anfang; für den Betrieb kommen die üblichen Sc
   er noch nicht erprobt.
 - **Barrierefreiheit automatisch geprüft.** axe-core findet nicht jeden Fehler; ein Test mit Bildschirmlesern und ein
   BITV-Test gehören zum nächsten Schritt. Gemessen ist Chrome; Firefox, Safari und Edge sind der nächste Prüfschritt.
-- **Medien:** Die Erstbefüllung liegt in drei Bildgrößen vor (`tools/medien.sh`); neu hochgeladene Bilder bleiben in
+- **Medien:** Die Erstbefüllung liegt in drei Bildgrößen vor; neu hochgeladene Bilder bleiben in
   ihrer Originalgröße. Untertitel werden als Text im Formular gepflegt.
 - **Anmeldung:** eigene Konten mit Passwort. Ein zentrales Anmeldesystem (SAML oder OpenID Connect) wird bei Bedarf
   angeschlossen; das betrifft nur die Anmeldung.
