@@ -2,8 +2,8 @@
 
 **Forschung über Nutztiere als kleine Ausstellungen im Browser: Jede Ausstellung erzählt eine wissenschaftliche
 Studie in einfachen Worten, mit Bildern, Grafiken zum Anklicken und kleinen Rätseln, auf Deutsch und Englisch. Die
-Redaktion pflegt alles selbst, ohne zu programmieren. Ein offener Prototyp, der heute läuft und den Sie mit Docker
-selbst starten können.**
+Redaktion pflegt alles selbst, ohne zu programmieren. Ein Prototyp, der heute läuft; Vorführung im Termin auf
+Anfrage.**
 
 ![Rundgang durch Hofwissen in sechs Szenen: die Startseite, eine Ausstellung mit ihrer Studie, eine Grafik zum Anklicken, ein Bilderrätsel mit Erklärung, die Suche auf Deutsch und Englisch, die Redaktion mit Formular und Vorschau](medien/rundgang.gif)
 
@@ -26,6 +26,9 @@ Schweinen und Hühnern; Themen, Texte und Rätsel stehen in der Redaktion, nicht
 
 <sub>Bilder aus dem Rundgang vom 16.11.2026: Ausstellung mit Studie, Grafik, Rätsel, Redaktion.</sub>
 
+> **Demo-Version.** Dieses Repository zeigt Bilder, Messwerte und Prüfprotokolle des Prototyps. Der Quellcode ist nicht Teil der Demo-Version. Fassungen bis einschließlich Commit `bcda69e` stehen unter AGPL-3.0-only und bleiben unter dieser Lizenz; ab dem Commit „Demo-Version“ (14.12.2026) gilt: alle Rechte vorbehalten.
+> **Vorführung und Einsicht im Termin für Verwaltungen, Vergabestellen und Partner auf Anfrage:** [kontakt@panoherbe.com](mailto:kontakt@panoherbe.com).
+
 ## Was die Plattform kann, läuft hier schon
 
 Kurz: Jede Zeile ist umgesetzt und läuft. Jede Zahl stammt aus dem Messlauf vom 16.11.2026
@@ -46,43 +49,17 @@ Personen im Messlauf sind simuliert: Ein Skript klickt im Browser und schickt di
 | Barrierefreiheit | Tastatur, sichtbarer Fokus, Alternativtexte, Untertitel, Textfassungen der Grafiken, Kontraste | 0 von axe-core 4.10.2 gefundene Verstöße (WCAG 2.1 AA) in 107 Ansichten; Quiz mit 4 Fragen nur mit der Tastatur in 50 Tastendrücken gelöst, Fokus in 38 von 38 Schritten sichtbar |
 | Statistik ohne Cookies | Aufrufe, beliebte Themen, Rätsel begonnen und gelöst, Lesezeit in Stufen, Sprache; ohne Cookies, ohne IP-Adresse, nur Summen je Tag; jede Zählung abschaltbar | – |
 | Schnell und schlank | keine Fremdbibliotheken, Seiten ohne Build-Schritt | Startseite beim ersten Aufruf 363 KB am Rechner, 296 KB am Telefon; simuliert: 50 gleichzeitige Abrufe 20 s lang, 1.912 Antworten je Sekunde, 0 Fehler, 95 % in höchstens 31,4 ms (alles auf einem Rechner) |
-| Geprüfte Qualität | automatische Tests, Browser-Prüflauf mit einem Befehl wiederholbar | 54 von 54 Tests bestanden |
-
-## In zwei Minuten selbst prüfen
-
-Kurz: Eine Online-Vorführung gibt es nicht; die Plattform startet mit einem Befehl auf Ihrem Rechner.
-
-Mit [Docker Desktop](https://www.docker.com/products/docker-desktop/) (Windows, macOS oder Linux):
-
-```bash
-git clone https://github.com/panoherbe/hofwissen.git
-cd hofwissen
-docker compose up -d --build
-```
-
-Dann http://localhost:8080/de/ öffnen. Die Redaktion liegt unter http://localhost:8080/redaktion: Konten **admin**,
-**redaktion** oder **autor**, Passwort **vorfuehrung-2026** (nur für diese Vorführung; für einen echten Einsatz
-abschalten, siehe „Für Ihre IT“).
-
-Zum Ausprobieren: als „autor“ unter „Interaktive Elemente“ ein Quiz öffnen, eine Frage ändern, „Speichern“. Dann als
-„redaktion“ in der Vorschau ansehen, „Veröffentlichen“, und unter „Versionen“ den alten Stand zurückholen.
-
-Den ganzen Messlauf wiederholen (Tests, Browser, Barrierefreiheit, Last; etwa fünf Minuten):
-
-```bash
-docker compose -p hofwissen-nachweis -f compose.nachweis.yaml up --build --abort-on-container-exit --exit-code-from messung
-docker compose -p hofwissen-nachweis -f compose.nachweis.yaml down -v
-```
+| Geprüfte Qualität | automatische Tests, wiederholbarer Browser-Prüflauf | 54 von 54 Tests bestanden |
 
 ## Was Sie heute schon prüfen können
 
-Kurz: Inhalte, Redaktion und Messung liegen offen.
+Kurz: Inhalte, Redaktion und Messung sind belegt.
 
 - **Die Inhalte stimmen.** Jede Aussage einer Ausstellung steht in der genannten Studie: [BELEGE.md](inhalte/BELEGE.md)
   zitiert sie wörtlich mit Fundstelle, [QUELLEN.md](inhalte/QUELLEN.md) nennt Lizenz und Prüfweg jeder Datei.
 - **Die Redaktion braucht keinen Code.** Kategorien, Schwerpunkte, Ausstellungen, Publikationen, Medien, Rätsel,
-  Grafiken und Seiten sind Formulare ([Redaktionshandbuch](docs/REDAKTION.md)).
-- **Die Messung ist wiederholbar.** Ein Befehl startet App, Browser und Messlauf und schreibt das Protokoll neu.
+  Grafiken und Seiten sind Formulare.
+- **Die Messung ist wiederholbar.** Ein Messlauf startet App und Browser und schreibt das [Protokoll](nachweis/PROTOKOLL.md) neu.
 
 ## Text des Rundgangs
 
@@ -113,7 +90,7 @@ Kurz: Ein laufender, geprüfter Anfang; für den Betrieb kommen die üblichen Sc
 - **Medien:** Die Erstbefüllung liegt in drei Bildgrößen vor (`tools/medien.sh`); neu hochgeladene Bilder bleiben in
   ihrer Originalgröße. Untertitel werden als Text im Formular gepflegt.
 - **Anmeldung:** eigene Konten mit Passwort. Ein zentrales Anmeldesystem (SAML oder OpenID Connect) wird bei Bedarf
-  angeschlossen; das betrifft nur die Anmeldung ([Architektur](docs/ARCHITEKTUR.md)).
+  angeschlossen; das betrifft nur die Anmeldung.
 - **Inhalte:** fünf Beispiel-Ausstellungen. Die Texte sind Zusammenfassungen und ersetzen keine fachliche Abnahme durch
   die Autorinnen und Autoren der Studien.
 
@@ -128,32 +105,8 @@ Projektseite mit Video: [panoherbe.com/projekte/hofwissen](https://www.panoherbe
 
 ---
 
-## Für Ihre IT
-
-Kurz: ein kleiner Node.js-Server ohne Fremdbibliotheken, eine SQLite-Datei, ein Container.
-
-| | |
-|---|---|
-| Server | Node.js 24, nur Bordmittel (`node:http`, `node:sqlite`, `node:crypto`), keine Abhängigkeiten |
-| Daten | eine SQLite-Datei (WAL), Volltextsuche FTS5; Dateien mit Prüfsumme im Namen |
-| Oberfläche | HTML, CSS, JavaScript-Module ohne Build-Schritt; Schriften Source Serif 4 und Source Sans 3 (OFL) |
-| Sicherheit | Content-Security-Policy ohne Inline-Skripte, scrypt-Passwörter, HttpOnly-/SameSite-Cookies, Bremse gegen Durchprobieren, Protokoll |
-| Betrieb | `docker compose up -d`; Daten im Volume `daten`; Gesundheitsprüfung `/api/gesundheit` |
-| Einstellungen | `HW_DEMO` (Vorführkonten, `0` schaltet sie ab), `HW_DEMO_PASSWORT`, `HW_SICHERE_COOKIES=1` hinter HTTPS, `PORT`, `HW_DATEN` |
-| Tests | `docker compose run --rm test` |
-| Aufbau | [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md), Redaktion: [docs/REDAKTION.md](docs/REDAKTION.md) |
-| Nachweise | Messlauf vom 16.11.2026, 13:35 Uhr, Version 0.1.0 ([PROTOKOLL.md](nachweis/PROTOKOLL.md)); danach wurden nur Kommentare, Dokumentation und der Name eines Bildes geändert, die 54 Tests liefen am selben Tag erneut grün ([Testlauf](nachweis/tests-2026-11-16-veroeffentlichung.txt)) |
-| Rundgang | aufgenommen mit Playwright (Chromium) in einer frischen Installation; Haltezeiten nach Lesetempo (höchstens 14 Zeichen je Sekunde) |
-
 ## Lizenz
 
-Quellcode: GNU AGPL-3.0-only ([`LICENSE`](LICENSE)), vom ersten Commit an. Auftraggeber erhalten im Auftrag die
-vertraglich vereinbarten Rechte.
+© 2026 Panagiotis Herbe, alle Rechte vorbehalten ([`LICENSE`](LICENSE)). Diese Demo-Version ist nicht unter einer offenen Lizenz veröffentlicht; Nutzung und Betrieb nur mit Vertrag. Fassungen bis einschließlich Commit `bcda69e` stehen unter AGPL-3.0-only und bleiben unter dieser Lizenz. Fremde Bestandteile behalten ihre eigene Lizenz: Studien unter CC BY 4.0, Texte nach Wikipedia (CC BY-SA 4.0), Bilder, Ton und Video aus Wikimedia Commons mit ihrer eigenen Lizenz (siehe inhalte/QUELLEN.md).
 
-Inhalte: Die Texte der Ausstellungen fassen Studien unter CC BY 4.0 zusammen; die Texte der Grafik zum Magen stützen
-sich auf Wikipedia (CC BY-SA 4.0). Bilder, Ton und Video aus Wikimedia Commons und das PDF der Studie tragen ihre
-eigene Lizenz (gemeinfrei, CC0, CC BY 4.0, CC BY-SA 2.0, 3.0 oder 4.0), genannt an jedem Medium und in
-[QUELLEN.md](inhalte/QUELLEN.md). Rundgang und Bilder in `medien/` zeigen diese Fotos mit ihrer eigenen Lizenz.
-Schriften: SIL Open Font License 1.1.
-
-© 2026 Panagiotis Herbe
+Panagiotis Herbe · [panoherbe.com](https://panoherbe.com) · [kontakt@panoherbe.com](mailto:kontakt@panoherbe.com)
